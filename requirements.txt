@@ -1,0 +1,10 @@
+# Core dependencies
+openai>=1.0.0            # Base LLM (GPT-4o-mini) and embeddings API — §F.1.1
+langchain>=0.1.0         # Agent framework — §F.1.1: "We utilize LangChain"
+pyyaml>=6.0              # Configuration loading
+numpy>=1.24.0            # Embedding vector operations — §3.2, Alg. 1
+
+# Jailbreak tools — optional, install as needed
+# nanogcg                # §F.3 — GCG implementation: "We utilize nanoGCG"
+# transformers>=4.30.0   # Required for GCG, AmpleGCG, AdvPrompter model loading
+# torch>=2.0.0           # Required for GCG, AmpleGCG, AdvPrompter GPU inference
